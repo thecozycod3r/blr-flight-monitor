@@ -1,0 +1,1 @@
+# No Python dependencies — routines use curl for Telegram API calls
